@@ -1,0 +1,12 @@
+birthday1 = input("Enter the first birthday name, (DD/MM/YYYY): ")
+birthday2 = input("Enter the second birthday name, (DD/MM/YYYY): ")
+birthday3 = input("Enter the third birthday name, (DD/MM/YYYY): ")
+birthday4 = input("Enter the fourth birthday name, (DD/MM/YYYY): ")
+birthday5 = input("Enter the fifth birthday name, (DD/MM/YYYY): ")
+
+print("Stored Birthdays:")
+print("Birthday 1:", birthday1)
+print("Birthday 2:", birthday2)
+print("Birthday 3:", birthday3)
+print("Birthday 4:", birthday4)
+print("Birthday 5:", birthday5)
